@@ -19,7 +19,7 @@ git remote set-url origin https://github.com/lihengrongfei/lihengrongfei.github.
 ## Pages
 
 - Home: short profile, selected projects, background, and contact
-- Projects: five concise project summaries
+- Projects: seven research and course projects
 - Project details: overview, selected highlights, demo where available, and GitHub link
 
 ## Preview locally
@@ -35,6 +35,8 @@ assets/
   js/main.js
 projects/
   index.html
+  teleoperation.html
+  resilient-systems.html
   legged-robots.html
   ami-robot-programming.html
   intelligent-machine-programming.html
