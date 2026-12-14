@@ -2,29 +2,43 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="TALOS terrain-adaptive walking project by Hengrongfei Li.">
+  <meta name="description" content="Testing a humanoid walking controller on three progressively harder obstacle courses.">
   <title>TALOS Terrain-Adaptive Walking — Hengrongfei Li</title>
-  <link rel="stylesheet" href="../assets/css/styles.css"><script src="../assets/js/main.js" defer></script>
+  <link rel="stylesheet" href="../assets/css/styles.css?v=8"><script src="../assets/js/main.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header"><div class="nav-wrap"><a class="brand" href="../index.html">Home</a><button class="menu-button" type="button" aria-label="Toggle navigation" aria-expanded="false"><span></span></button><nav class="nav-links" aria-label="Main navigation"><a href="../index.html">About</a><a href="index.html" aria-current="page">Projects</a><a href="../index.html#background">Background</a><a class="nav-cv" href="../resources/files/Hengrongfei_Li_CV.pdf" target="_blank" rel="noopener">CV</a></nav></div></header>
+  <header class="site-header"><div class="nav-wrap"><a class="brand" href="../index.html?v=8">Home</a><button class="menu-button" type="button" aria-label="Toggle navigation" aria-expanded="false"><span></span></button><nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html?v=8">Projects</a>
+        <a href="../index.html?v=8#experience">Experience</a>
+        <a href="../index.html?v=8#education">Education</a>
+        <a class="nav-cv" href="../resources/files/Hengrongfei_Li_CV.pdf?v=20261214" target="_blank" rel="noopener">CV</a>
+      </nav></div></header>
   <div class="site-layout">
-    <aside class="profile" aria-label="Profile"><img class="profile-photo" src="../resources/files/hengrongfei-li-portrait.jpg" alt="Portrait of Hengrongfei Li"><h1>Hengrongfei Li</h1><p class="profile-role">M.Sc. student in Electrical Engineering at the Technical University of Munich</p><div class="profile-links"><span class="location"><img class="profile-icon" src="../assets/icons/geo-alt.svg" alt="" aria-hidden="true">Munich, Germany</span><a href="mailto:hengrongfei.li@tum.de"><img class="profile-icon" src="../assets/icons/envelope.svg" alt="" aria-hidden="true">Email</a><a href="https://github.com/lihengrongfei" target="_blank" rel="noopener"><img class="profile-icon" src="../assets/icons/github.svg" alt="" aria-hidden="true">GitHub</a><a href="https://www.linkedin.com/in/hengrongfei-li" target="_blank" rel="noopener"><img class="profile-icon" src="../assets/icons/linkedin.svg" alt="" aria-hidden="true">LinkedIn</a><a href="../resources/files/Hengrongfei_Li_CV.pdf" target="_blank" rel="noopener"><img class="profile-icon" src="../assets/icons/file-earmark-arrow-down.svg" alt="" aria-hidden="true">Curriculum Vitae</a></div></aside>
+    <aside class="profile" aria-label="Profile"><img class="profile-photo" src="../resources/files/hengrongfei-li-portrait.jpg?v=20261214" alt="Portrait of Hengrongfei Li"><h1>Hengrongfei Li</h1><p class="profile-role">M.Sc. student in Electrical Engineering and Information Technology at TUM</p><div class="profile-links"><span class="location"><img class="profile-icon" src="../assets/icons/geo-alt.svg" alt="" aria-hidden="true">Munich, Germany</span><a href="mailto:hengrongfei.li@tum.de"><img class="profile-icon" src="../assets/icons/envelope.svg" alt="" aria-hidden="true">Email</a><a href="https://github.com/lihengrongfei" target="_blank" rel="noopener"><img class="profile-icon" src="../assets/icons/github.svg" alt="" aria-hidden="true">GitHub</a><a href="https://www.linkedin.com/in/hengrongfei-li" target="_blank" rel="noopener"><img class="profile-icon" src="../assets/icons/linkedin.svg" alt="" aria-hidden="true">LinkedIn</a><a href="../resources/files/Hengrongfei_Li_CV.pdf?v=20261214" target="_blank" rel="noopener"><img class="profile-icon" src="../assets/icons/file-earmark-arrow-down.svg" alt="" aria-hidden="true">Curriculum Vitae</a></div></aside>
     <main class="content" id="main">
-      <div class="breadcrumb"><a href="index.html">Projects</a> / TALOS Terrain-Adaptive Walking</div>
-      <header class="project-header"><p class="eyebrow">Robotics &amp; Control</p><h1 class="page-title">TALOS Terrain-Adaptive Walking</h1><p class="lead">A terrain-aware locomotion pipeline that enables the TALOS humanoid to plan footsteps, replan online, and walk across uneven obstacle tracks in MuJoCo.</p><div class="project-facts"><span>Apr — Jul 2026</span><span>ROS 2 · MuJoCo · MPC · TSID</span></div><p class="contribution"><strong>My role</strong> · I built the MuJoCo environment, terrain system and all three course layouts. Our team used these scenes to test footstep planning and optimize the walking controller.</p><div class="button-row"><a class="button button-primary" href="https://github.com/lihengrongfei/Modelling-and-control-of-legged-robots" target="_blank" rel="noopener">View on GitHub ↗</a></div></header>
-
+      <div class="breadcrumb"><a href="index.html?v=8">Projects</a> / TALOS Terrain-Adaptive Walking</div>
+      <header class="project-header">
+        <h1 class="page-title">TALOS Terrain-Adaptive Walking</h1>
+        <div class="project-facts"><span>Apr – Jul 2026</span><span>Robotics &amp; Control</span></div>
+      </header>
       <div class="terrain-grid" aria-label="TALOS terrain levels">
         <figure class="terrain-card"><img class="terrain-visual" src="../assets/images/talos/level-1.png" alt="TALOS walking on the fully known Level 1 track"><figcaption><strong>Level 1 · Fully known</strong><span>Fixed obstacle poses and a precomputed straight walking plan.</span></figcaption></figure>
         <figure class="terrain-card"><img class="terrain-visual" src="../assets/images/talos/level-2.png" alt="TALOS walking on the sensed Level 2 track"><figcaption><strong>Level 2 · Sense and replan</strong><span>Obstacle positions are detected online and footsteps update along the track.</span></figcaption></figure>
         <figure class="terrain-card"><img class="terrain-visual" src="../assets/images/talos/level-3.png" alt="TALOS turning on the two-dimensional Level 3 track"><figcaption><strong>Level 3 · 2-D turning</strong><span>Randomized position and heading require yaw-aware footstep replanning.</span></figcaption></figure>
       </div>
-
-      <section class="project-summary-grid"><div><h2>Overview</h2><p>The system combines terrain-aware footstep generation, a linear inverted pendulum model predictive controller, and task-space inverse dynamics. Each level introduces more uncertainty, progressing from a known one-dimensional track to online two-dimensional replanning.</p></div><div><h2>Highlights</h2><ul class="highlights"><li>Online terrain sensing and replanning</li><li>Yaw-aware 2-D footstep placement</li><li>Stable whole-body tracking in simulation</li></ul></div></section>
-      <div class="next-project"><a href="ami-robot-programming.html">Next project: Hybrid Vision for Drone Detection →</a></div>
+      <section class="project-copy">
+        <h2>My role</h2>
+        <p>I built the MuJoCo environment, terrain system and all three course layouts, and coordinated the team’s work on the ROS 2 walking controller.</p>
+        <h2>Description</h2>
+        <p>Each course starts with one terrain description. It generates both the MuJoCo geometry and the height map used by the controller, so the planner and simulator agree on where a foot can land.</p><p>The controller predicts center-of-mass motion and computes whole-body joint torques. The final course introduces turns and obstacles with varying orientations, so the robot must adjust both foot placement and heading.</p>
+        <h2>Keywords</h2>
+        <div class="interest-list"><span class="tag">TALOS</span><span class="tag">ROS 2</span><span class="tag">MuJoCo</span><span class="tag">LIP-MPC</span><span class="tag">Whole-body control</span></div>
+        <div class="button-row"><a class="button button-primary" href="https://github.com/lihengrongfei/Modelling-and-control-of-legged-robots" target="_blank" rel="noopener">View on GitHub ↗</a></div>
+      </section>
+      <div class="next-project"><a href="ami-robot-programming.html?v=8">Next project: Hybrid Vision for Drone Detection →</a></div>
     </main>
   </div>
-  <footer class="site-footer"><div class="footer-wrap"><span>© <span data-year></span> Hengrongfei Li</span><a href="index.html">All projects</a></div></footer>
+  <footer class="site-footer"><div class="footer-wrap"><span>© <span data-year></span> Hengrongfei Li</span><a href="index.html?v=8">All projects</a></div></footer>
 </body>
 </html>

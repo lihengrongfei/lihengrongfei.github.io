@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 428" fill="#163a4e" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" font-size="24">
+  <title>Unintended motion — four branches of the fault tree</title>
+  <rect width="760" height="428" fill="#f3f8fa"/>
+  <path d="M380 104V325 M298 195H462 M298 325H462" fill="none" stroke="#54859a" stroke-width="3"/>
+  <rect x="139" y="34" width="482" height="76" rx="8" fill="#135f78"/>
+  <text x="380" y="81" font-size="28" fill="white" font-weight="600">Unintended robot motion</text>
+  <circle cx="380" cy="195" r="32" fill="#fff" stroke="#54859a" stroke-width="3"/>
+  <text x="380" y="203" font-size="22" font-weight="600">OR</text>
+  <circle cx="380" cy="325" r="6" fill="#54859a"/>
+  <g fill="#fff" stroke="#abc8d4" stroke-width="2">
+    <rect x="26" y="146" width="276" height="98" rx="8"/>
+    <rect x="458" y="146" width="276" height="98" rx="8"/>
+    <rect x="26" y="276" width="276" height="98" rx="8"/>
+    <rect x="458" y="276" width="276" height="98" rx="8"/>
+  </g>
+  <text x="164" y="188">No stop request<tspan x="164" dy="30">reaches safety unit</tspan></text>
+  <text x="596" y="188">Stop request<tspan x="596" dy="30">arrives too late</tspan></text>
+  <text x="164" y="318">Safety unit fails<tspan x="164" dy="30">to stop motion</tspan></text>
+  <text x="596" y="318">Robot restarts<tspan x="596" dy="30">too early</tspan></text>
+</svg>

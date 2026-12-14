@@ -2,31 +2,39 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Humanoid Teleoperation project by Hengrongfei Li.">
+  <meta name="description" content="Using a wearable controller to demonstrate a kitchen task to the Unitree G1.">
   <title>Humanoid Teleoperation — Hengrongfei Li</title>
-  <link rel="stylesheet" href="../assets/css/styles.css"><script src="../assets/js/main.js" defer></script>
+  <link rel="stylesheet" href="../assets/css/styles.css?v=8"><script src="../assets/js/main.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header"><div class="nav-wrap"><a class="brand" href="../index.html">Home</a><button class="menu-button" type="button" aria-label="Toggle navigation" aria-expanded="false"><span></span></button><nav class="nav-links" aria-label="Main navigation"><a href="../index.html">About</a><a href="index.html" aria-current="page">Projects</a><a href="../index.html#background">Background</a><a class="nav-cv" href="../resources/files/Hengrongfei_Li_CV.pdf" target="_blank" rel="noopener">CV</a></nav></div></header>
+  <header class="site-header"><div class="nav-wrap"><a class="brand" href="../index.html?v=8">Home</a><button class="menu-button" type="button" aria-label="Toggle navigation" aria-expanded="false"><span></span></button><nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html?v=8">Projects</a>
+        <a href="../index.html?v=8#experience">Experience</a>
+        <a href="../index.html?v=8#education">Education</a>
+        <a class="nav-cv" href="../resources/files/Hengrongfei_Li_CV.pdf?v=20261214" target="_blank" rel="noopener">CV</a>
+      </nav></div></header>
   <div class="site-layout">
-    <aside class="profile" aria-label="Profile"><img class="profile-photo" src="../resources/files/hengrongfei-li-portrait.jpg" alt="Portrait of Hengrongfei Li"><h1>Hengrongfei Li</h1><p class="profile-role">M.Sc. student in Electrical Engineering at the Technical University of Munich</p><div class="profile-links"><span class="location"><img class="profile-icon" src="../assets/icons/geo-alt.svg" alt="" aria-hidden="true">Munich, Germany</span><a href="mailto:hengrongfei.li@tum.de"><img class="profile-icon" src="../assets/icons/envelope.svg" alt="" aria-hidden="true">Email</a><a href="https://github.com/lihengrongfei" target="_blank" rel="noopener"><img class="profile-icon" src="../assets/icons/github.svg" alt="" aria-hidden="true">GitHub</a><a href="https://www.linkedin.com/in/hengrongfei-li" target="_blank" rel="noopener"><img class="profile-icon" src="../assets/icons/linkedin.svg" alt="" aria-hidden="true">LinkedIn</a><a href="../resources/files/Hengrongfei_Li_CV.pdf" target="_blank" rel="noopener"><img class="profile-icon" src="../assets/icons/file-earmark-arrow-down.svg" alt="" aria-hidden="true">Curriculum Vitae</a></div></aside>
+    <aside class="profile" aria-label="Profile"><img class="profile-photo" src="../resources/files/hengrongfei-li-portrait.jpg?v=20261214" alt="Portrait of Hengrongfei Li"><h1>Hengrongfei Li</h1><p class="profile-role">M.Sc. student in Electrical Engineering and Information Technology at TUM</p><div class="profile-links"><span class="location"><img class="profile-icon" src="../assets/icons/geo-alt.svg" alt="" aria-hidden="true">Munich, Germany</span><a href="mailto:hengrongfei.li@tum.de"><img class="profile-icon" src="../assets/icons/envelope.svg" alt="" aria-hidden="true">Email</a><a href="https://github.com/lihengrongfei" target="_blank" rel="noopener"><img class="profile-icon" src="../assets/icons/github.svg" alt="" aria-hidden="true">GitHub</a><a href="https://www.linkedin.com/in/hengrongfei-li" target="_blank" rel="noopener"><img class="profile-icon" src="../assets/icons/linkedin.svg" alt="" aria-hidden="true">LinkedIn</a><a href="../resources/files/Hengrongfei_Li_CV.pdf?v=20261214" target="_blank" rel="noopener"><img class="profile-icon" src="../assets/icons/file-earmark-arrow-down.svg" alt="" aria-hidden="true">Curriculum Vitae</a></div></aside>
     <main class="content" id="main">
-      <div class="breadcrumb"><a href="index.html">Projects</a> / Humanoid Teleoperation</div>
+      <div class="breadcrumb"><a href="index.html?v=8">Projects</a> / Humanoid Teleoperation</div>
       <header class="project-header">
-        <p class="eyebrow">Robot Learning</p>
         <h1 class="page-title">Humanoid Teleoperation</h1>
-        <p class="lead">I use a wearable controller to study how a person can demonstrate a kitchen task to the Unitree G1 humanoid.</p>
-        <div class="project-facts"><span>Oct 2026 – Present</span><span>ROS 2 · Docker · Diffusion Policy</span></div>
-        <img class="equipment" src="../assets/images/child.jpg" alt="CHILD leader hardware with two articulated arms and hand grips">
+        <div class="project-facts"><span>Oct 2026 – Present</span><span>Robot Learning</span></div>
       </header>
-      <section class="project-summary-grid">
-        <div><h2>Hardware integration</h2><p>I assembled and wired the CHILD leader, deployed its ROS 2 software in Docker and developed tools to identify, calibrate and diagnose its servos. I integrated the leader with the G1 using the CHILD system developed by KIMLAB at the University of Illinois Urbana-Champaign.</p></div>
-        <div><h2>Learning from demonstrations</h2><p>At the Institute for Cognitive Systems, TUM, I designed a kitchen task to evaluate force feedback during teleoperation. I record demonstrations and use them to train Diffusion Policy models.</p></div>
+      <figure class="project-media"><img src="../assets/images/child.jpg" alt="The CHILD leader captures arm motion, torso orientation and gripper commands."><figcaption>The CHILD leader captures arm motion, torso orientation and gripper commands.</figcaption></figure>
+      <section class="project-copy">
+        <h2>My role</h2>
+        <p>I assembled and wired the CHILD leader, deployed its ROS 2 software in Docker and wrote tools to calibrate and diagnose the servos. At TUM’s Institute for Cognitive Systems, I also designed a kitchen task to evaluate force feedback.</p>
+        <h2>Description</h2>
+        <p>In the BiGym2 simulation, 14 arm joints on the wearable controller map to the G1’s arms. A torso sensor controls the waist, and two hand grips control the grippers. The operator feels feedback through the leader while manipulating objects.</p><p>I record demonstrations and use them to train Diffusion Policy models. The integration builds on the CHILD system developed by KIMLAB at the University of Illinois Urbana-Champaign.</p>
+        <h2>Keywords</h2>
+        <div class="interest-list"><span class="tag">Unitree G1</span><span class="tag">ROS 2</span><span class="tag">BiGym2</span><span class="tag">Force feedback</span><span class="tag">Imitation learning</span><span class="tag">Diffusion Policy</span></div>
+
       </section>
-      <div class="next-project"><a href="resilient-systems.html">Next project: Resilient Cognitive Systems →</a></div>
+      <div class="next-project"><a href="resilient-systems.html?v=8">Next project: Resilient Cognitive Systems →</a></div>
     </main>
   </div>
-  <footer class="site-footer"><div class="footer-wrap"><span>© <span data-year></span> Hengrongfei Li</span><a href="index.html">All projects</a></div></footer>
+  <footer class="site-footer"><div class="footer-wrap"><span>© <span data-year></span> Hengrongfei Li</span><a href="index.html?v=8">All projects</a></div></footer>
 </body>
 </html>

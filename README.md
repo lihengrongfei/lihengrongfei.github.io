@@ -18,8 +18,8 @@ git remote set-url origin https://github.com/lihengrongfei/lihengrongfei.github.
 
 ## Pages
 
-- Home: short profile, selected projects, background, and contact
-- Projects: seven research and course projects
+- Home: short profile, latest three projects, experience, education, and contact
+- Projects: eight research and course projects
 - Project details: overview, selected highlights, demo where available, and GitHub link
 
 ## Preview locally
@@ -35,6 +35,7 @@ assets/
   js/main.js
 projects/
   index.html
+  ainex-bounce-four.html
   teleoperation.html
   resilient-systems.html
   legged-robots.html
